@@ -1,5 +1,4 @@
-[index.html.html](https://github.com/user-attachments/files/29819769/index.html.html)
-# unionmarketplace<!DOCTYPE html>
+
 <html lang="es">
 <head>
     <meta charset="UTF-8">
